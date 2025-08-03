@@ -1,7 +1,4 @@
-# soundness-002
-soundness-002
-
-# Soundness Update
+# Soundness Update # soundness-002
 
 Run each command **one by one**:  
 
